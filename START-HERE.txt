@@ -1,0 +1,6 @@
+GHULAM'S LIFE PLANNER V1
+1. Extract ZIP.
+2. Double-click index.html (Chrome / Edge).
+3. Settings > Semester setup > masukkan tanggal resmi > Load semester.
+4. Baca README.md untuk Google Calendar, ChatGPT, backup, GitHub Pages dan HP.
+Data lokal, tidak ada biaya wajib. Jangan unggah backup pribadi ke GitHub.
